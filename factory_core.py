@@ -14,7 +14,7 @@ class ModelFactoryEngine:
         """Scrapes web search summaries using DuckDuckGo HTML layout safely."""
         try:
             headers = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
-            response = requests.get(f"https://html.duckgo.com/html/?q={requests.utils.quote(query)}", headers=headers, timeout=10)
+            response = requests.get(f"https://html.duckduckgo.com/html/?q={requests.utils.quote(query)}", headers=headers, timeout=10)
             if response.status_code!= 200:
                 return "Web data fetch skipped due to network limitations."
 
