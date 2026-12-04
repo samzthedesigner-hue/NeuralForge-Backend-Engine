@@ -9,7 +9,7 @@ app = FastAPI(title="NeuralForge Backend Engine", version="2.1")
 
 API_KEY_NAME = "x-api-key"
 api_key_header = APIKeyHeader(name=API_KEY_NAME, auto_error=False)
-NEURALFORGE_MASTER_KEY = os.environ.get("NEURALFORGE_MASTER_KEY", "neuralforge-secret-secure-key")
+NEURALFORGE_MASTER_KEY = os.environ.get("NEURALFORGE_MASTER_KEY", "").strip()
 
 def verify_api_key(api_key: str = Security(api_key_header)):
     if api_key == NEURALFORGE_MASTER_KEY:
