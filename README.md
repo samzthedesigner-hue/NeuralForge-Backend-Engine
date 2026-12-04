@@ -11,3 +11,8 @@ NeuralForge is a lightweight, cloud-assisted backend engine designed to generate
 ## API Endpoints
 * `POST /api/build-model`: Accepts project parameters and triggers asynchronous adaptation.
 * `GET /api/status/{project_id}`: Checks build progress, retrieves download routes, or purges expired sessions past the retention window.
+
+
+## Required environment
+
+Set `NEURALFORGE_MASTER_KEY` to a private random value of at least 32 characters in the deployment environment. The API rejects requests until this key is configured; no public default key is shipped in the source.
